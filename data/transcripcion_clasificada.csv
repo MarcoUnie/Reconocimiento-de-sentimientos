@@ -1,0 +1,45 @@
+tiempo,text,segundos,sentimiento,score
+0:00,"Aquí te lo dejo, ya sé que no es el sitio más adecuado para él, pero mira, es que estamos saturados En cuanto podamos, nos lo llevamos a un sitio más acorde con su situación.",0,NEG,0.5772379
+0:27,"Aquí tienes los informes, las medicinas...",27,NEU,0.84143376
+0:30,"Esta es la última valoración y en esta maleta están todas sus pertenencias. De acuerdo, firma aquí y ya está todo.",30,NEU,0.85819227
+0:39,"María, ¿otra vez por los pasillos? ¿Quieres hacer el favor de salir al recreo con los demás niños?",39,NEG,0.8598442
+0:51,¡Niños! (palmas) ¡Niños! Este es vuestro nuevo compañero.,51,NEU,0.62316716
+0:55,"Como veis es un poco especial, pero entre todos tenemos que conseguir que se sienta a gusto el tiempo que esté entre nosotros, ¿de acuerdo? Bueno, vamos a empezar con la clase.",55,NEU,0.49932298
+1:04,¿Recordáis que ayer hablábamos de la importancia de las comas?,64,NEU,0.7029306
+1:08,Las comas pueden cambiar el sentido de una frase hasta convertirla en otra completamente diferente… Aquí por lo menos te dará el solecito un rato.,68,NEU,0.71286136
+1:19,"Ahora vuelvo, ¿vale?",79,NEU,0.63081986
+1:32,"Pero María… ¿Dónde vas? Hola, ¿cómo te llamas?",92,NEU,0.7020878
+1:42,Yo me llamo María. ¡Bienvenido al cole! ¿No sabes andar?,102,NEU,0.61415565
+1:53,¿Ni hablar? ¿No sabes nada? ¿Qué te pasa? Eres un poco raro.,113,NEG,0.9452854
+2:00,"Mira, es muy fácil: si quieres mover una mano haces así y la mueves Y si quieres hablar haces así: ¡Hola!",120,NEU,0.5450455
+2:11,"y lo haces. ¡María, ven a jugar con nosotras! Y si te pica un brazo…",131,NEU,0.6439031
+2:20,"¿Cómo te rascas? Yo, cuando me pica un brazo, no me puedo aguantar…",140,NEG,0.9313273
+2:36,"¡Jo, María! ¿Pero qué haces? ¿Quieres jugar conmigo a la comba? Mira, es muy divertido…",156,POS,0.85370076
+2:59,¡Qué rara es María!,179,NEG,0.9016059
+3:08,Ya sé lo que te pasa: a ti lo que te gusta es el fútbol.,188,NEU,0.47618222
+3:14,"Máxima concentración, el delantero va a chutar.",194,NEU,0.7411975
+3:17,"Es el máximo goleador del campeonato, pero la portera es la más chula de la competición.",197,POS,0.8818238
+3:26,"Impresionante patadón le ha dado al balón, que se acerca como una bala a la portería.",206,POS,0.43137193
+3:38,"¡Gol! ¡Gol! ¡Gol! ¡""Eu Niño da silla du ruedas"" ha metido gol, gol gol. ¡Pero qué rara es María!",218,NEG,0.3901019
+3:56,"Seño, ¡Déjeme a mí, que yo puedo! ¡Muy bien, de acuerdo!",236,POS,0.6407212
+4:00,"Chocolate ¡Choco choco lala, choco chocotete, chocola, chocote, chocolate!",240,NEU,0.70683664
+4:10,Érase una vez una bruja enamorada de un príncipe.,250,NEU,0.64068145
+4:16,"Uno, dos, Uno, dos, Uno, dos, ¡Capitán, salve a la doncella!",256,NEU,0.62975967
+4:31,"¡Auxilio, capitán! ¡Solo vos podéis salvarme! ¡No conseguiréis salvarla!",271,NEG,0.38392314
+4:40,"La doncella está a buen recaudo ¡Jo, jo, jo! (…) y el príncipe y la bruxa fueron felices por siempre jamás.",280,POS,0.90123683
+4:53,"Un, dos, tres, al escondite inglés, sin mover las manos ni los pies. Un, dos, tres, al escondite inglés, sin mover las manos ni los pies.",293,NEU,0.74075717
+5:04,"¡Ah, te he pillado!",304,POS,0.44032544
+5:22,¡Sí! Tú solito lo has conseguido.,322,POS,0.9145642
+5:25,Vas a recuperarte y vas a andar y también a hablar y vamos a viajar por todo el mundo. ¿Sabes que hay sitios donde comen hormigas?,325,NEU,0.6713141
+5:33,"Bueno, no hace falta que comamos hormigas… María...",333,NEU,0.6784388
+5:46,Hoy no puede salir al recreo.,346,NEG,0.5842708
+5:49,"Mira, está muy cansadito.",349,NEG,0.89446133
+5:52,Si quieres puedes quedarte aquí con él y le haces compañía. ¿Qué te pasa? ¿No te apetece jugar hoy?,352,NEU,0.45509255
+7:28,"La, la, lalala, lalalala…",448,NEU,0.659256
+7:38,¡Sí! ¡Ya anda! ¡Soy la mejor entrenadora del mundo! ¡Ah! ¡Seguro que ha sido él!,458,POS,0.94826883
+7:48,"No nos podíamos imaginar que estuviera tan malito, no, nunca se está preparada para algo así.",468,NEG,0.95945585
+7:56,"Bueno, por lo menos ha sido por la noche y sin sufrir. La verdad es que… es que su cara era de alegría.",476,POS,0.9388932
+8:06,No sé cómo se lo vamos a decir a los niños…,486,NEG,0.618809
+8:11,"Sobre todo a María, se había hecho muy amiga de el…",491,NEU,0.4737765
+8:15,"Ya lo sé Recogeremos sus cosas lo antes posible, siento que hayáis tenido que pasar por este trance…",495,NEG,0.7732928
+9:08,"Buenos días, niños. Soy María, vuestra nueva profesora.",548,POS,0.5846199
